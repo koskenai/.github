@@ -1,0 +1,40 @@
+name: Bug report
+description: A tool gives a wrong result, stops with an error or crashes.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Tool version
+      description: The output of `mytuner -version` or `pgtuner -version`.
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: Database server
+      description: Product and version, for example MySQL 8.4.3, MariaDB 11.4.2 or PostgreSQL 17.2. Say if it is a managed service.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: The command that you ran. Remove passwords.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Result
+      description: What happened. Paste the output or the finding IDs (use -ids). Remove names that are private.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What you expected to happen.
+    validations:
+      required: true
