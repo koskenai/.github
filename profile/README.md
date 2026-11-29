@@ -20,7 +20,8 @@ Both tools are one binary each. They only read from the server and they never ch
 
 ## Community
 
-- Questions, ideas and help: [Kosken Community](https://github.com/koskenai/community/discussions).
-- Bugs: the issues of each repository.
+- Questions, ideas and help about Kosken and its tools: [Kosken Community](https://github.com/orgs/koskenai/discussions).
+- Bugs in Kosken: [Report a bug](https://github.com/koskenai/community/issues/new/choose).
+- Bugs in mytuner or pgtuner: the issues of each repository.
 - Security problems: [SECURITY.md](https://github.com/koskenai/.github/blob/main/SECURITY.md).
 - Contact: support@kosken.ai.

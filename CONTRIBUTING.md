@@ -4,7 +4,7 @@ Thank you for your help with the Kosken open source tools. This guide applies to
 
 ## Before you start
 
-- For a question, use [Kosken Community](https://github.com/koskenai/community/discussions).
+- For a question about Kosken or a tool, use [Kosken Community](https://github.com/orgs/koskenai/discussions).
 - For a bug, open an issue in the repository of the tool. Give the version (`<tool> -version`), the server version and the output.
 - For a large change, open an issue first. Then we can agree on the design before you write the code.
 - For a security problem, do not open an issue. Read [SECURITY.md](SECURITY.md).

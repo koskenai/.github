@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Question or idea
-    url: https://github.com/koskenai/community/discussions
+  - name: Question or idea about Kosken or a tool
+    url: https://github.com/orgs/koskenai/discussions
     about: Ask in Kosken Community.
+  - name: Bug in Kosken
+    url: https://github.com/koskenai/community/issues/new/choose
+    about: Report it in the community repository.
   - name: Security problem
     url: https://github.com/koskenai/.github/blob/main/SECURITY.md
     about: Do not open a public issue. Read the security policy.
